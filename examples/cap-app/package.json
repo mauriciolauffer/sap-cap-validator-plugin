@@ -5,7 +5,7 @@
     "start": "cds-serve"
   },
   "dependencies": {
-    "@sap/cds": "*",
+    "@sap/cds": "^10.2.3",
     "sap-cap-validator-plugin": "*"
   },
   "devDependencies": {
